@@ -1,0 +1,79 @@
+# Qt build artifacts
+build/
+*.pro.user*
+*.qmake.stash
+*.qmake.cache
+*.moc/
+*.obj/
+*.o
+*.a
+*.so
+*.dll
+*.dylib
+*.exe
+*.app
+*.dSYM/
+*.qmlc
+*.jsc
+*.rcc
+*.qrc
+*.ts
+*.qm
+
+# Qt Creator
+*.autosave
+*.creator*
+*.user
+*.user.*
+*.bak
+*.swp
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake-build-*/
+CMakeScripts/
+Testing/
+CTestTestfile.cmake
+Makefile
+cmake_install.cmake
+install_manifest.txt
+
+# macOS/iOS
+.DS_Store
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+xcuserdata/
+*.xcuserstate
+*.xcworkspace
+*.xcodeproj/project.xcworkspace/xcuserdata
+
+# Android
+*.apk
+*.ap_
+*.cxx/
+*.gradle/
+*.idea/
+*.keystore
+local.properties
+.gradle/
+captures/
+.externalNativeBuild/
+output.json
+
+# QML cache
+*.qmlc
+*.jsc
+
+# General
+*.log
+*.tmp
+*.temp
+*.cache
+*.orig
+*.rej
+
+# VS Code
+.vscode/
